@@ -1,6 +1,6 @@
 # Copilot CLI Tool Mapping
 
-Skills use Claude Code tool names. When you encounter these in a skill, use your platform equivalent:
+Skills use Qwen tool names. When you encounter these in a skill, use your platform equivalent:
 
 | Skill references | Copilot CLI equivalent |
 |-----------------|----------------------|
@@ -23,7 +23,7 @@ Skills use Claude Code tool names. When you encounter these in a skill, use your
 
 Copilot CLI's `task` tool accepts an `agent_type` parameter:
 
-| Claude Code agent | Copilot CLI equivalent |
+| Qwen agent | Copilot CLI equivalent |
 |-------------------|----------------------|
 | `general-purpose` | `"general-purpose"` |
 | `Explore` | `"explore"` |
@@ -31,7 +31,7 @@ Copilot CLI's `task` tool accepts an `agent_type` parameter:
 
 ## Async shell sessions
 
-Copilot CLI supports persistent async shell sessions, which have no direct Claude Code equivalent:
+Copilot CLI supports persistent async shell sessions, which have no direct Qwen equivalent:
 
 | Tool | Purpose |
 |------|---------|

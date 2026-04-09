@@ -66,10 +66,10 @@ Each agent gets:
 ### 3. Dispatch in Parallel
 
 ```typescript
-// In Claude Code / AI environment
-Task("Fix agent-tool-abort.test.ts failures")
-Task("Fix batch-completion-behavior.test.ts failures")
-Task("Fix tool-approval-race-conditions.test.ts failures")
+// Delegate each scope to a subagent
+delegate to your subagent: "Fix agent-tool-abort.test.ts failures"
+delegate to your subagent: "Fix batch-completion-behavior.test.ts failures"
+delegate to your subagent: "Fix tool-approval-race-conditions.test.ts failures"
 // All three run concurrently
 ```
 
